@@ -14,7 +14,6 @@
 ## 승인·환경
 
 - 승인 계획 SHA256: `96b92989d6018fbf96558adda8e1fae9888541abd3f75f3a047e72ea8fae01d1` (실제 파일 해시 일치 확인).
-- 로컬 경로: `C:/Users/DS/harness/pubchem-drug-explorer`.
 - Windows 11, Node.js 24.21.0, 실제 설치 Chrome 157.0.8103.79. 기존 사용자 프로필을 사용하거나 변경하지 않고 Playwright 격리 프로필로 실행.
 - 증거 JSON의 시각은 UTC 원자료입니다. 아래 사람이 읽는 시각은 UTC+09:00으로 표시합니다.
 
